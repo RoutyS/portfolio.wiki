@@ -1,4 +1,5 @@
-Welcome to the portfolio wiki!
+TO DO
+
 
 - faire la barre de home dans timeline 
 - faire stage et alternance ensemble ex choix entre les deux 
